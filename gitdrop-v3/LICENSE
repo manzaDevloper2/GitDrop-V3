@@ -1,0 +1,61 @@
+GitDrop — Proprietary License
+Copyright (c) 2026 MΛNZΛ_DΞV (https://github.com/manzaDevloper2)
+All Rights Reserved.
+
+1. OWNERSHIP
+   This software, including its source code, design, and documentation
+   ("GitDrop" / "the Software"), is the exclusive intellectual property of
+   MΛNZΛ_DΞV ("the Author"). This license does not transfer any ownership
+   rights to any user or third party.
+
+2. PERMITTED USE
+   You ARE allowed, free of charge, to:
+   a. Use the Software for personal, non-commercial purposes.
+   b. Download, fork, or clone the Software's source code for personal
+      learning, study, and experimentation.
+   c. Self-host an unmodified or lightly modified copy of the Software for
+      your own personal use (e.g. your own GitHub Pages, Vercel, or Netlify
+      deployment), provided author credit (Section 4) remains intact.
+
+3. RESTRICTIONS
+   You are NOT allowed, without prior written permission from the Author, to:
+   a. Sell, rent, sublicense, or otherwise commercially exploit the Software
+      or any derivative of it.
+   b. Redistribute the Software, in original or modified form, as if it were
+      your own original work.
+   c. Remove, hide, or alter the Author's name, credit, branding, or links
+      ("MΛNZΛ_DΞV") from the source code, user interface (footer, ticker,
+      splash screen), or documentation (README, LICENSE).
+   d. Use the Author's name, brand, or likeness to promote a derivative
+      product without consent.
+
+4. ATTRIBUTION
+   Any public deployment, fork, or redistribution of the Software must keep
+   visible credit to the original Author, MΛNZΛ_DΞV, with a link back to
+   https://github.com/manzaDevloper2 or https://manzabioku.vercel.app.
+
+5. THIRD-PARTY COMPONENTS
+   The Software uses third-party open-source libraries (e.g. JSZip) loaded
+   via CDN under their own respective licenses. This license does not apply
+   to those third-party components; refer to their own license terms.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE — INCLUDING, WITHOUT LIMITATION, ANY LOSS OF
+   DATA, REPOSITORY, OR GITHUB TOKEN MISUSE RESULTING FROM HOW THE SOFTWARE
+   IS SELF-HOSTED OR CONFIGURED BY A THIRD PARTY.
+
+8. TERMINATION
+   Any use that violates Section 3 automatically terminates the permissions
+   granted in Section 2, effective immediately, without notice.
+
+9. CONTACT
+   For commercial licensing, permission requests, or questions about this
+   license, contact the Author via https://manzabioku.vercel.app.

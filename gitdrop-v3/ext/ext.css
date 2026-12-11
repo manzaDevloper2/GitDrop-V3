@@ -1,0 +1,56 @@
+/* ext.css · komponen baru, memakai variabel tema yang sudah ada (tidak mengubah CSS lama) */
+.nv{display:flex;gap:6px;overflow-x:auto;margin:0 0 14px;padding-bottom:4px;scrollbar-width:none}
+.nv::-webkit-scrollbar{display:none}
+.nv button{flex:none;height:32px;padding:0 11px;background:#0a0a0a;border:1px solid #333;color:#999;font:600 10.5px var(--mono);letter-spacing:.04em;cursor:pointer}
+.nv button.on{background:#1f1f1f;color:#fff;box-shadow:inset 0 -2px 0 var(--red)}
+.pane{display:none}.pane.on{display:block}
+.me{display:flex;align-items:center;gap:7px;font:10px var(--mono);color:var(--muted);min-width:0}
+.me img{width:24px;height:24px;border:1px solid #444;background:#111;flex:none}
+.me span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.li{display:flex;align-items:center;gap:8px;background:#0b0b0b;border:1px solid #222;padding:9px 10px;margin-bottom:6px;min-width:0;font-size:11.5px}
+.li .m{flex:1;min-width:0}.li .m b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.li .m small{display:block;font:10px var(--mono);color:var(--muted);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip{font:9px var(--mono);padding:2px 6px;border:1px solid #3a3a3a;color:#aaa}
+.chip.g{color:var(--green);border-color:#1f6e4f}.chip.r{color:#ff8a8a;border-color:#5a2222}.chip.p{color:var(--purple);border-color:#4a3380}
+.lang{display:flex;height:8px;border:1px solid #2a2a2a;overflow:hidden;margin-top:8px}.lang i{display:block;height:100%}
+.sp{display:inline-block;width:10px;height:10px;border:2px solid #666;border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;vertical-align:-1px;margin-right:6px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.toasts{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:6px;align-items:center;z-index:60;pointer-events:none}
+.toast{width:100%;max-width:520px;padding:10px 12px;background:var(--panel);border:1px solid #333;border-left:3px solid var(--blue);box-shadow:3px 3px 0 #202020;font:11px var(--mono);color:#ddd}
+.toast.ok{border-left-color:var(--green)}.toast.err{border-left-color:var(--red)}.toast.warn{border-left-color:#e5b65c}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.72);display:grid;place-items:center;padding:14px;z-index:50}
+.md{width:100%;max-width:420px;background:var(--panel);border:1px solid #444;box-shadow:4px 4px 0 #222;padding:16px}
+.md h3{font-size:14px;margin-bottom:8px}.md p{font-size:12px;color:#bbb;line-height:1.55;white-space:pre-wrap}
+.md .row{margin-top:14px}.md .row .btn{margin-top:0}
+
+/* HUD notif sticky */
+.hud{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(8,8,8,.96);border:1px solid var(--line);padding:8px 10px;margin-bottom:12px;box-shadow:2px 2px 0 #202020;font:10.5px var(--mono);cursor:pointer}
+.hud .hc{display:flex;gap:6px;flex-wrap:wrap}
+.hud .hm{margin-top:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hud .hh{margin-top:6px;border-top:1px dashed #2a2a2a;padding-top:6px;color:#aaa;line-height:1.6;overflow-wrap:anywhere}
+
+/* ===== SMOOTH · transisi halus, tema tidak diubah ===== */
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
+button,.btn,.li,.nv button{touch-action:manipulation}
+.btn,.nv button,.li,.chip,.hud,.inp{transition:background-color .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease,transform .12s ease,opacity .2s ease}
+.btn:active:not(:disabled),.nv button:active{transform:translate(1px,1px)}
+.li[style*="cursor"]:active{transform:scale(.992)}
+.nv{scroll-snap-type:x proximity}.nv button{scroll-snap-align:center}
+@media (prefers-reduced-motion:no-preference){
+  .pane.on,[data-tab]:not(.hide){animation:gd-in .28s cubic-bezier(.2,.8,.2,1) backwards}
+  .li{animation:gd-row .32s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(min(var(--i,0),10)*28ms)}
+  .ebanner>*{animation:gd-in .24s ease backwards}
+  .ov{animation:gd-fade .18s ease both}.md{animation:gd-pop .24s cubic-bezier(.2,.9,.3,1.15) both}
+  .toast{animation:gd-toast .28s cubic-bezier(.2,.9,.3,1.1) both}.toast.out{animation:gd-toast-out .22s ease both}
+  .hm.flash{animation:gd-msg .3s ease}
+  .empty.sk{position:relative;overflow:hidden}
+  .empty.sk:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent);transform:translateX(-100%);animation:gd-sh 1.1s ease-in-out infinite}
+}
+@keyframes gd-in{from{opacity:0;transform:translateY(8px)}}
+@keyframes gd-row{from{opacity:0;transform:translateY(6px)}}
+@keyframes gd-fade{from{opacity:0}}
+@keyframes gd-pop{from{opacity:0;transform:translateY(10px) scale(.97)}}
+@keyframes gd-toast{from{opacity:0;transform:translateY(12px)}}
+@keyframes gd-toast-out{to{opacity:0;transform:translateY(8px)}}
+@keyframes gd-msg{from{opacity:.2;transform:translateX(-4px)}}
+@keyframes gd-sh{to{transform:translateX(100%)}}
